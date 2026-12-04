@@ -88,24 +88,15 @@ I'm **Ifazul Haque** — an electronics engineer in training who spends most of 
 ## 04 · Signal
 
 <p align="center">
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fifazulhq&query=%24.public_repos&label=PUBLIC%20REPOS&style=for-the-badge&labelColor=060D18&color=16243B&logo=github&logoColor=7DD3FC" alt="Public repositories">
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fifazulhq&query=%24.followers&label=FOLLOWERS&style=for-the-badge&labelColor=060D18&color=16243B&logo=github&logoColor=A78BFA" alt="Followers">
-  <img src="https://img.shields.io/badge/LOCATION-INDIA%20%C2%B7%20UTC%2B5%3A30-0A1627?style=for-the-badge&labelColor=060D18&color=16243B" alt="Location: India, UTC+5:30">
-</p>
-
-<p align="center">
   <img width="98%" src="https://streak-stats.demolab.com?user=ifazulhq&background=0A1424&border=1A2C46&stroke=1A2C46&ring=A78BFA&fire=FB923C&currStreakNum=7DD3FC&currStreakLabel=7DD3FC&sideNums=93A9C2&sideLabels=93A9C2&dates=5E7591&hide_border=true" alt="Contribution streak">
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ifazulhq/ifazulhq/output/github-snake-dark.svg">
-    <img src="https://raw.githubusercontent.com/ifazulhq/ifazulhq/output/github-snake.svg" width="100%" alt="Animated snake eating the contribution graph">
-  </picture>
+  <img src="assets/snake.svg" width="100%" alt="Animated snake eating the contribution graph">
 </p>
 
 <p align="center">
-  <sub>The snake is generated nightly by a GitHub Action — see <code>.github/workflows/snake.yml</code>.</sub>
+  <sub>One square per day, one gulp per contribution — the snake runs the whole year on loop.</sub>
 </p>
 
 <p align="center">
