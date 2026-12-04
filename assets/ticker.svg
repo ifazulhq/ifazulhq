@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="70" viewBox="0 0 1200 70" fill="none" role="img" aria-label="Technology stack marquee: TypeScript, Next.js, React, Node.js, Express, Prisma, PostgreSQL, Redis, BullMQ, AWS S3, Gemini AI, Vercel">
+  <defs>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#000"/>
+      <stop offset="0.07" stop-color="#fff"/>
+      <stop offset="0.93" stop-color="#fff"/>
+      <stop offset="1" stop-color="#000"/>
+    </linearGradient>
+    <mask id="fadeMask">
+      <rect width="1200" height="70" fill="url(#fade)"/>
+    </mask>
+  </defs>
+
+  <path d="M0 1 H1200" stroke="#13223A"/>
+  <path d="M0 69 H1200" stroke="#13223A"/>
+
+  <g mask="url(#fadeMask)">
+    <g>
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-1638 0" dur="34s" repeatCount="indefinite"/>
+      <g id="row" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="11.5" letter-spacing="1.6" fill="#A9BED6">
+        <rect x="0" y="18" width="132" height="34" rx="17" fill="#0A1627" stroke="#1A2C46"/>
+        <circle cx="17" cy="35" r="3" fill="#38BDF8"/>
+        <text x="30" y="40">TypeScript</text>
+
+        <rect x="152" y="18" width="118" height="34" rx="17" fill="#0A1627" stroke="#1A2C46"/>
+        <circle cx="169" cy="35" r="3" fill="#F8FAFC"/>
+        <text x="182" y="40">Next.js</text>
+
+        <rect x="290" y="18" width="108" height="34" rx="17" fill="#0A1627" stroke="#1A2C46"/>
+        <circle cx="307" cy="35" r="3" fill="#38BDF8"/>
+        <text x="320" y="40">React</text>
+
+        <rect x="418" y="18" width="118" height="34" rx="17" fill="#0A1627" stroke="#1A2C46"/>
+        <circle cx="435" cy="35" r="3" fill="#34D399"/>
+        <text x="448" y="40">Node.js</text>
+
+        <rect x="556" y="18" width="124" height="34" rx="17" fill="#0A1627" stroke="#1A2C46"/>
+        <circle cx="573" cy="35" r="3" fill="#94A3B8"/>
+        <text x="586" y="40">Express</text>
+
+        <rect x="700" y="18" width="108" height="34" rx="17" fill="#0A1627" stroke="#1A2C46"/>
+        <circle cx="717" cy="35" r="3" fill="#A78BFA"/>
+        <text x="730" y="40">Prisma</text>
+
+        <rect x="828" y="18" width="146" height="34" rx="17" fill="#0A1627" stroke="#1A2C46"/>
+        <circle cx="845" cy="35" r="3" fill="#60A5FA"/>
+        <text x="858" y="40">PostgreSQL</text>
+
+        <rect x="994" y="18" width="104" height="34" rx="17" fill="#0A1627" stroke="#1A2C46"/>
+        <circle cx="1011" cy="35" r="3" fill="#FB923C"/>
+        <text x="1024" y="40">Redis</text>
+
+        <rect x="1118" y="18" width="112" height="34" rx="17" fill="#0A1627" stroke="#1A2C46"/>
+        <circle cx="1135" cy="35" r="3" fill="#A78BFA"/>
+        <text x="1148" y="40">BullMQ</text>
+
+        <rect x="1250" y="18" width="108" height="34" rx="17" fill="#0A1627" stroke="#1A2C46"/>
+        <circle cx="1267" cy="35" r="3" fill="#FB923C"/>
+        <text x="1280" y="40">AWS S3</text>
+
+        <rect x="1378" y="18" width="132" height="34" rx="17" fill="#0A1627" stroke="#1A2C46"/>
+        <circle cx="1395" cy="35" r="3" fill="#A78BFA"/>
+        <text x="1408" y="40">Gemini AI</text>
+
+        <rect x="1530" y="18" width="108" height="34" rx="17" fill="#0A1627" stroke="#1A2C46"/>
+        <circle cx="1547" cy="35" r="3" fill="#F8FAFC"/>
+        <text x="1560" y="40">Vercel</text>
+      </g>
+      <use href="#row" x="1638"/>
+    </g>
+  </g>
+</svg>

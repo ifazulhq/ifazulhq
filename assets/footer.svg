@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" fill="none" role="img" aria-label="Let's turn ideas into systems. Building in public, real-time systems, AI and hardware.">
+  <defs>
+    <linearGradient id="fbg" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#071021"/>
+      <stop offset="1" stop-color="#04070F"/>
+    </linearGradient>
+    <linearGradient id="ftext" x1="72" y1="160" x2="820" y2="200" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8FAFC"/>
+      <stop offset="0.45" stop-color="#7DD3FC"/>
+      <stop offset="0.8" stop-color="#A78BFA"/>
+      <stop offset="1" stop-color="#FB923C"/>
+    </linearGradient>
+    <linearGradient id="fsweep" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#fff" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fline" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#16243B" stop-opacity="0"/>
+      <stop offset="0.3" stop-color="#16243B"/>
+      <stop offset="0.7" stop-color="#16243B"/>
+      <stop offset="1" stop-color="#16243B" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="flip">
+      <rect x="60" y="60" width="900" height="170"/>
+    </clipPath>
+    <filter id="fblur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="1199" height="299" rx="22" fill="url(#fbg)" stroke="#16243B"/>
+
+  <g fill="#BFDBFE">
+    <circle cx="70" cy="40" r="1"><animate attributeName="opacity" values="0.15;0.8;0.15" dur="3.4s" repeatCount="indefinite"/></circle>
+    <circle cx="180" cy="22" r="0.7"><animate attributeName="opacity" values="0.1;0.6;0.1" dur="4.2s" begin="0.7s" repeatCount="indefinite"/></circle>
+    <circle cx="330" cy="48" r="0.8"><animate attributeName="opacity" values="0.12;0.7;0.12" dur="3.8s" begin="1.3s" repeatCount="indefinite"/></circle>
+    <circle cx="720" cy="26" r="0.8"><animate attributeName="opacity" values="0.1;0.75;0.1" dur="3.1s" begin="0.3s" repeatCount="indefinite"/></circle>
+    <circle cx="940" cy="70" r="0.7"><animate attributeName="opacity" values="0.15;0.7;0.15" dur="4.6s" begin="1.1s" repeatCount="indefinite"/></circle>
+    <circle cx="1140" cy="52" r="0.9"><animate attributeName="opacity" values="0.1;0.8;0.1" dur="3.6s" begin="1.8s" repeatCount="indefinite"/></circle>
+  </g>
+
+  <circle cx="1080" cy="170" r="140" fill="none" stroke="#16243B" stroke-dasharray="2 10">
+    <animateTransform attributeName="transform" type="rotate" from="0 1080 170" to="360 1080 170" dur="70s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1220" cy="170" r="5" fill="#38BDF8" opacity="0.8">
+    <animateTransform attributeName="transform" type="rotate" from="0 1080 170" to="360 1080 170" dur="24s" repeatCount="indefinite"/>
+  </circle>
+  <text x="1080" y="205" text-anchor="middle" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="150" font-weight="800" fill="none" stroke="#1B3557" stroke-width="1.2" letter-spacing="2">IH</text>
+
+  <text x="72" y="86" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="12" letter-spacing="4" fill="#5E7591">NEXT SIGNAL</text>
+
+  <g clip-path="url(#flip)" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="64" font-weight="800" letter-spacing="-0.5">
+    <text x="72" y="150" fill="#0C1C31">LET'S TURN</text>
+    <text x="72" y="212" fill="#0C1C31">IDEAS INTO SYSTEMS.</text>
+    <text x="72" y="150" fill="url(#ftext)">LET'S TURN</text>
+    <text x="72" y="212" fill="url(#ftext)">IDEAS INTO SYSTEMS.</text>
+    <rect x="-240" y="90" width="150" height="140" fill="url(#fsweep)" opacity="0" transform="skewX(-14)" filter="url(#fblur)">
+      <animate attributeName="x" values="-240;1080" dur="3.2s" begin="1.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.35;0" keyTimes="0;0.5;1" dur="3.2s" begin="1.2s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <text x="72" y="252" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="12" letter-spacing="2.4" fill="#7C8BA1">BUILDING IN PUBLIC · REAL-TIME SYSTEMS · AI × HARDWARE</text>
+
+  <path d="M72 272 H1128" stroke="url(#fline)"/>
+
+  <path d="M60 34 h14 M67 27 v14" stroke="#2C4C74" stroke-width="1"/>
+  <path d="M1126 266 h14 M1133 259 v14" stroke="#2C4C74" stroke-width="1"/>
+</svg>

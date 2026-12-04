@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="250" viewBox="0 0 600 250" fill="none" role="img" aria-label="Grove Type — timed typing rounds with personal bests and shareable score cards.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="600" y2="250" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0A1424"/><stop offset="1" stop-color="#060C18"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="600" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1A2C46"/><stop offset="0.5" stop-color="#2F6E57"/><stop offset="1" stop-color="#1A2C46"/>
+    </linearGradient>
+    <radialGradient id="orb">
+      <stop stop-color="#34D399" stop-opacity="0.32"/><stop offset="1" stop-color="#34D399" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="grn" x1="398" y1="120" x2="544" y2="60" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#34D399"/><stop offset="1" stop-color="#7DD3FC"/>
+    </linearGradient>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="599" height="249" rx="20" fill="url(#bg)" stroke="url(#edge)"/>
+  <circle cx="520" cy="30" r="95" fill="url(#orb)" opacity="0.55"/>
+  <path d="M0 1 H120" stroke="#34D399" stroke-opacity="0.8" stroke-width="2"/>
+
+  <text x="26" y="44" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="10.5" letter-spacing="3" fill="#5E7591">06 / TYPE</text>
+  <text x="26" y="84" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="29" font-weight="700" fill="#F1F6FC">Grove Type</text>
+  <text x="26" y="112" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#93A9C2">Timed rounds, personal bests,</text>
+  <text x="26" y="132" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#93A9C2">shareable score cards.</text>
+
+  <g font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="10" letter-spacing="1.5" fill="#9FB6D1" text-anchor="middle">
+    <rect x="26" y="154" width="96" height="26" rx="13" fill="#0A1627" stroke="#1C3554"/>
+    <text x="74" y="171.5">JavaScript</text>
+    <rect x="130" y="154" width="72" height="26" rx="13" fill="#0A1627" stroke="#1C3554"/>
+    <text x="166" y="171.5">Canvas</text>
+    <rect x="210" y="154" width="66" height="26" rx="13" fill="#0A1627" stroke="#1C3554"/>
+    <text x="243" y="171.5">Arcade</text>
+  </g>
+
+  <text x="26" y="222" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="10.5" letter-spacing="2.5" fill="#34D399">VIEW REPO →</text>
+
+  <g>
+    <polyline points="398,118 416,102 434,110 452,88 470,96 490,72 508,82 526,58 544,70" fill="none" stroke="#1E3A5F" stroke-width="2" stroke-linejoin="round"/>
+    <polyline points="398,118 416,102 434,110 452,88 470,96 490,72 508,82 526,58 544,70" fill="none" stroke="url(#grn)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="36 220">
+      <animate attributeName="stroke-dashoffset" values="0;-256" dur="4.5s" repeatCount="indefinite"/>
+    </polyline>
+    <circle cx="544" cy="70" r="3" fill="#34D399" filter="url(#glow)">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="544" y="58" text-anchor="end" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="8" letter-spacing="1.5" fill="#3D5A7E">WPM</text>
+  </g>
+
+  <g font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" text-anchor="middle" font-size="7.5" fill="#3D5A7E">
+    <g>
+      <rect x="398" y="140" width="24" height="20" rx="4" fill="#0B1A2D" stroke="#1E3A5F"/><text x="410" y="153">a</text>
+      <rect x="428" y="140" width="24" height="20" rx="4" fill="#0B1A2D" stroke="#1E3A5F"/><text x="440" y="153">s</text>
+      <rect x="458" y="140" width="24" height="20" rx="4" fill="#0B1A2D" stroke="#1E3A5F"/><text x="470" y="153">d</text>
+      <rect x="488" y="140" width="24" height="20" rx="4" fill="#38BDF8" stroke="#7DD3FC">
+        <animate attributeName="fill" values="#0B1A2D;#38BDF8;#0B1A2D" dur="1.8s" repeatCount="indefinite"/>
+        <animate attributeName="fill-opacity" values="1;0.85;1" dur="1.8s" repeatCount="indefinite"/>
+      </rect><text x="500" y="153">f</text>
+
+      <rect x="398" y="166" width="24" height="20" rx="4" fill="#0B1A2D" stroke="#1E3A5F"/><text x="410" y="179">j</text>
+      <rect x="428" y="166" width="24" height="20" rx="4" fill="#0B1A2D" stroke="#1E3A5F"/><text x="440" y="179">k</text>
+      <rect x="458" y="166" width="24" height="20" rx="4" fill="#34D399" stroke="#6EE7B7">
+        <animate attributeName="fill" values="#0B1A2D;#34D399;#0B1A2D" dur="1.8s" begin="0.5s" repeatCount="indefinite"/>
+      </rect>
+      <text x="470" y="179">l</text>
+      <rect x="488" y="166" width="24" height="20" rx="4" fill="#0B1A2D" stroke="#1E3A5F"/><text x="500" y="179">;</text>
+
+      <rect x="398" y="192" width="114" height="20" rx="4" fill="#0B1A2D" stroke="#1E3A5F"/><text x="455" y="205">space</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="250" viewBox="0 0 600 250" fill="none" role="img" aria-label="Roll Call Kolkata — an editorial street-food atlas with ten stops and an illustrated food map.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="600" y2="250" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0A1424"/><stop offset="1" stop-color="#060C18"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="600" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1A2C46"/><stop offset="0.5" stop-color="#8A5A2B"/><stop offset="1" stop-color="#1A2C46"/>
+    </linearGradient>
+    <radialGradient id="orb">
+      <stop stop-color="#F59E0B" stop-opacity="0.32"/><stop offset="1" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="599" height="249" rx="20" fill="url(#bg)" stroke="url(#edge)"/>
+  <circle cx="520" cy="30" r="95" fill="url(#orb)" opacity="0.55"/>
+  <path d="M0 1 H120" stroke="#F59E0B" stroke-opacity="0.8" stroke-width="2"/>
+
+  <text x="26" y="44" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="10.5" letter-spacing="3" fill="#5E7591">05 / ATLAS</text>
+  <text x="26" y="84" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="29" font-weight="700" fill="#F1F6FC">Roll Call Kolkata</text>
+  <text x="26" y="112" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#93A9C2">Ten legendary food stops,</text>
+  <text x="26" y="132" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#93A9C2">illustrated and mapped.</text>
+
+  <g font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="10" letter-spacing="1.5" fill="#9FB6D1" text-anchor="middle">
+    <rect x="26" y="154" width="62" height="26" rx="13" fill="#0A1627" stroke="#1C3554"/>
+    <text x="57" y="171.5">HTML</text>
+    <rect x="96" y="154" width="60" height="26" rx="13" fill="#0A1627" stroke="#1C3554"/>
+    <text x="126" y="171.5">CSS</text>
+    <rect x="164" y="154" width="94" height="26" rx="13" fill="#0A1627" stroke="#1C3554"/>
+    <text x="211" y="171.5">Vanilla JS</text>
+  </g>
+
+  <text x="26" y="222" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="10.5" letter-spacing="2.5" fill="#F59E0B">VIEW REPO →</text>
+
+  <g>
+    <rect x="380" y="50" width="104" height="62" rx="10" fill="#0B1626" stroke="#2A3B52"/>
+    <text x="390" y="68" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="8" letter-spacing="1.8" fill="#8CA3BD">KOLKATA</text>
+    <rect x="390" y="76" width="58" height="3" rx="1.5" fill="#1E3A5F"/>
+    <rect x="390" y="84" width="42" height="3" rx="1.5" fill="#1E3A5F"/>
+    <rect x="390" y="92" width="50" height="3" rx="1.5" fill="#1E3A5F"/>
+    <text x="390" y="105" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="8" letter-spacing="1.2" fill="#5E7591">10 STOPS</text>
+  </g>
+
+  <path d="M392 172 C 420 150, 440 196, 468 158 S 520 120, 548 86" stroke="#F59E0B" stroke-width="1.6" stroke-dasharray="3 7" opacity="0.9">
+    <animate attributeName="stroke-dashoffset" values="0;-100" dur="5s" repeatCount="indefinite"/>
+  </path>
+
+  <circle cx="392" cy="172" r="3" fill="#FB923C"/>
+  <circle cx="430" cy="166" r="2" fill="#F59E0B" opacity="0.7"/>
+  <circle cx="468" cy="158" r="3" fill="#FB923C"/>
+  <circle cx="510" cy="132" r="2" fill="#F59E0B" opacity="0.7"/>
+  <circle cx="548" cy="86" r="3" fill="#FB923C"/>
+
+  <g>
+    <path d="M548 52 c 14 0 24 11 24 24 c 0 17 -24 34 -24 34 c 0 0 -24 -17 -24 -34 c 0 -13 10 -24 24 -24 z" fill="#FB923C" stroke="#7C2D12" stroke-width="1"/>
+    <circle cx="548" cy="77" r="7" fill="#0B1626"/>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="2.4s" repeatCount="indefinite"/>
+  </g>
+</svg>

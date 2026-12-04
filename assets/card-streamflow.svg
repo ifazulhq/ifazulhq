@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="250" viewBox="0 0 600 250" fill="none" role="img" aria-label="StreamFlow — resumable uploads, BullMQ transcodes and adaptive HLS delivery.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="600" y2="250" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0A1424"/><stop offset="1" stop-color="#060C18"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="600" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1A2C46"/><stop offset="0.5" stop-color="#2F5D8A"/><stop offset="1" stop-color="#1A2C46"/>
+    </linearGradient>
+    <radialGradient id="orb">
+      <stop stop-color="#38BDF8" stop-opacity="0.4"/><stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="599" height="249" rx="20" fill="url(#bg)" stroke="url(#edge)"/>
+  <circle cx="520" cy="30" r="95" fill="url(#orb)" opacity="0.55"/>
+  <path d="M0 1 H120" stroke="#38BDF8" stroke-opacity="0.8" stroke-width="2"/>
+
+  <text x="26" y="44" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="10.5" letter-spacing="3" fill="#5E7591">01 / STREAMING</text>
+  <text x="26" y="84" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="29" font-weight="700" fill="#F1F6FC">StreamFlow</text>
+  <text x="26" y="112" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#93A9C2">Resumable uploads, BullMQ</text>
+  <text x="26" y="132" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#93A9C2">transcodes + adaptive HLS.</text>
+
+  <g font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="10" letter-spacing="1.5" fill="#9FB6D1" text-anchor="middle">
+    <rect x="26" y="154" width="76" height="26" rx="13" fill="#0A1627" stroke="#1C3554"/>
+    <text x="64" y="171.5">Next.js</text>
+    <rect x="110" y="154" width="78" height="26" rx="13" fill="#0A1627" stroke="#1C3554"/>
+    <text x="149" y="171.5">Express</text>
+    <rect x="196" y="154" width="64" height="26" rx="13" fill="#0A1627" stroke="#1C3554"/>
+    <text x="228" y="171.5">Redis</text>
+  </g>
+
+  <text x="26" y="222" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="10.5" letter-spacing="2.5" fill="#38BDF8">VIEW REPO →</text>
+
+  <g>
+    <rect x="392" y="54" width="148" height="82" rx="10" fill="#061322" stroke="#23476F"/>
+    <circle cx="466" cy="95" r="17" fill="none" stroke="#38BDF8" stroke-width="1.5" opacity="0.85"/>
+    <path d="M460 87 L478 95 L460 103 Z" fill="#7DD3FC"/>
+    <circle cx="466" cy="95" r="17" fill="none" stroke="#38BDF8" stroke-width="1">
+      <animate attributeName="r" values="17;28" dur="2.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.55;0" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+    <rect x="396" y="58" width="140" height="2" fill="#38BDF8" opacity="0.22">
+      <animate attributeName="y" values="58;130" dur="2.6s" repeatCount="indefinite"/>
+    </rect>
+    <text x="556" y="66" text-anchor="end" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="8.5" letter-spacing="1.5" fill="#3D5A7E">HLS</text>
+
+    <rect x="392" y="150" width="150" height="11" rx="5.5" fill="#0B1A2D" stroke="#1E3A5F"/>
+    <rect x="392" y="166" width="118" height="11" rx="5.5" fill="#0B1A2D" stroke="#1E3A5F"/>
+    <rect x="392" y="182" width="90" height="11" rx="5.5" fill="#0B1A2D" stroke="#1E3A5F"/>
+
+    <circle cy="155.5" r="2.2" fill="#7DD3FC">
+      <animate attributeName="cx" values="398;538" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cy="171.5" r="2.2" fill="#A78BFA">
+      <animate attributeName="cx" values="398;506" dur="2.2s" begin="0.9s" repeatCount="indefinite"/>
+    </circle>
+    <circle cy="187.5" r="2.2" fill="#FB923C">
+      <animate attributeName="cx" values="398;478" dur="1.8s" begin="0.4s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+</svg>

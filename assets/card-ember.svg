@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="250" viewBox="0 0 600 250" fill="none" role="img" aria-label="Ember — warm Pomodoro with synthesized lo-fi and offline PWA.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="600" y2="250" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0A1424"/><stop offset="1" stop-color="#060C18"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="600" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1A2C46"/><stop offset="0.5" stop-color="#7A4A32"/><stop offset="1" stop-color="#1A2C46"/>
+    </linearGradient>
+    <radialGradient id="orb">
+      <stop stop-color="#FB923C" stop-opacity="0.4"/><stop offset="1" stop-color="#FB923C" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="prog" x1="416" y1="64" x2="524" y2="172" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FB923C"/><stop offset="0.6" stop-color="#F472B6"/><stop offset="1" stop-color="#A78BFA"/>
+    </linearGradient>
+    <radialGradient id="core">
+      <stop stop-color="#FDE68A"/><stop offset="0.55" stop-color="#FB923C"/><stop offset="1" stop-color="#7C2D12"/>
+    </radialGradient>
+    <linearGradient id="flame" x1="470" y1="96" x2="470" y2="134" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FDE68A"/><stop offset="1" stop-color="#F97316"/>
+    </linearGradient>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="599" height="249" rx="20" fill="url(#bg)" stroke="url(#edge)"/>
+  <circle cx="510" cy="40" r="100" fill="url(#orb)" opacity="0.5"/>
+  <path d="M0 1 H120" stroke="#FB923C" stroke-opacity="0.8" stroke-width="2"/>
+
+  <text x="26" y="44" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="10.5" letter-spacing="3" fill="#5E7591">04 / FOCUS</text>
+  <text x="26" y="84" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="29" font-weight="700" fill="#F1F6FC">Ember</text>
+  <text x="26" y="112" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#93A9C2">Pomodoro, synthesized lo-fi</text>
+  <text x="26" y="132" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#93A9C2">and an offline-ready PWA.</text>
+
+  <g font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="10" letter-spacing="1.5" fill="#9FB6D1" text-anchor="middle">
+    <rect x="26" y="154" width="90" height="26" rx="13" fill="#0A1627" stroke="#1C3554"/>
+    <text x="71" y="171.5">TypeScript</text>
+    <rect x="124" y="154" width="56" height="26" rx="13" fill="#0A1627" stroke="#1C3554"/>
+    <text x="152" y="171.5">PWA</text>
+    <rect x="188" y="154" width="88" height="26" rx="13" fill="#0A1627" stroke="#1C3554"/>
+    <text x="232" y="171.5">Web Audio</text>
+  </g>
+
+  <text x="26" y="222" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="10.5" letter-spacing="2.5" fill="#FB923C">VIEW REPO →</text>
+
+  <g>
+    <circle cx="470" cy="116" r="54" fill="none" stroke="#241B2E" stroke-width="8"/>
+    <circle cx="470" cy="116" r="54" fill="none" stroke="url(#prog)" stroke-width="8" stroke-linecap="round" transform="rotate(-90 470 116)" stroke-dasharray="140 340">
+      <animate attributeName="stroke-dasharray" values="140 340;255 340;140 340" dur="20s" repeatCount="indefinite"/>
+    </circle>
+
+    <circle cx="470" cy="116" r="20" fill="url(#core)" opacity="0.25" filter="url(#glow)">
+      <animate attributeName="r" values="18;24;18" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <path d="M470 96 C484 114 479 126 470 134 C461 126 456 114 470 96 Z" fill="url(#flame)">
+      <animate attributeName="opacity" values="0.75;1;0.75" dur="2.6s" repeatCount="indefinite"/>
+    </path>
+
+    <g fill="#FB923C" opacity="0.8">
+      <rect x="428" y="188" width="5" height="12" rx="2.5">
+        <animate attributeName="height" values="6;16;9;18;12" dur="1.6s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="194;184;191;182;188" dur="1.6s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="443" y="184" width="5" height="16" rx="2.5">
+        <animate attributeName="height" values="14;6;18;8;14" dur="1.9s" begin="0.2s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="186;194;182;192;186" dur="1.9s" begin="0.2s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="458" y="186" width="5" height="14" rx="2.5">
+        <animate attributeName="height" values="8;18;10;16;8" dur="1.5s" begin="0.4s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="192;182;190;184;192" dur="1.5s" begin="0.4s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="473" y="186" width="5" height="14" rx="2.5">
+        <animate attributeName="height" values="16;8;14;6;16" dur="1.8s" begin="0.1s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="184;192;186;194;184" dur="1.8s" begin="0.1s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="488" y="188" width="5" height="12" rx="2.5">
+        <animate attributeName="height" values="10;18;6;14;10" dur="1.7s" begin="0.3s" repeatCount="indefinite"/>
+        <animate attributeName="y" values="190;182;194;186;190" dur="1.7s" begin="0.3s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="250" viewBox="0 0 600 250" fill="none" role="img" aria-label="SyncArch — real-time collaborative circuits and embedded C++.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="600" y2="250" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0A1424"/><stop offset="1" stop-color="#060C18"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="600" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1A2C46"/><stop offset="0.5" stop-color="#7A5632"/><stop offset="1" stop-color="#1A2C46"/>
+    </linearGradient>
+    <radialGradient id="orb">
+      <stop stop-color="#FB923C" stop-opacity="0.32"/><stop offset="1" stop-color="#FB923C" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="599" height="249" rx="20" fill="url(#bg)" stroke="url(#edge)"/>
+  <circle cx="520" cy="30" r="95" fill="url(#orb)" opacity="0.55"/>
+  <path d="M0 1 H120" stroke="#FB923C" stroke-opacity="0.8" stroke-width="2"/>
+
+  <text x="26" y="44" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="10.5" letter-spacing="3" fill="#5E7591">03 / COLLAB</text>
+  <text x="26" y="84" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="29" font-weight="700" fill="#F1F6FC">SyncArch</text>
+  <text x="26" y="112" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#93A9C2">Collaborative circuits, embedded</text>
+  <text x="26" y="132" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#93A9C2">C++ and live logic views.</text>
+
+  <g font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="10" letter-spacing="1.5" fill="#9FB6D1" text-anchor="middle">
+    <rect x="26" y="154" width="96" height="26" rx="13" fill="#0A1627" stroke="#1C3554"/>
+    <text x="74" y="171.5">JavaScript</text>
+    <rect x="130" y="154" width="86" height="26" rx="13" fill="#0A1627" stroke="#1C3554"/>
+    <text x="173" y="171.5">Realtime</text>
+    <rect x="224" y="154" width="56" height="26" rx="13" fill="#0A1627" stroke="#1C3554"/>
+    <text x="252" y="171.5">C++</text>
+  </g>
+
+  <text x="26" y="222" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="10.5" letter-spacing="2.5" fill="#FB923C">VIEW REPO →</text>
+
+  <g stroke="#23405F" stroke-width="1.2">
+    <path d="M405 118 L505 128"/>
+    <path d="M505 128 L492 78"/>
+    <path d="M505 128 L552 152"/>
+    <path d="M505 128 L458 186"/>
+  </g>
+
+  <circle r="2.4" fill="#7DD3FC">
+    <animateMotion dur="3s" repeatCount="indefinite" path="M405 118 L505 128"/>
+  </circle>
+  <circle r="2.4" fill="#FB923C">
+    <animateMotion dur="2.4s" begin="0.8s" repeatCount="indefinite" path="M505 128 L552 152"/>
+  </circle>
+
+  <circle cx="405" cy="118" r="4" fill="#38BDF8"/>
+  <circle cx="492" cy="78" r="4" fill="#38BDF8"/>
+  <circle cx="552" cy="152" r="4" fill="#38BDF8"/>
+  <circle cx="458" cy="186" r="4" fill="#38BDF8"/>
+  <circle cx="505" cy="128" r="6.5" fill="#A78BFA" filter="url(#glow)"/>
+  <circle cx="505" cy="128" r="11" fill="none" stroke="#A78BFA" opacity="0.4">
+    <animate attributeName="r" values="10;18;10" dur="3.2s" repeatCount="indefinite"/>
+  </circle>
+
+  <rect x="478" y="64" width="28" height="28" rx="5" fill="none" stroke="#38BDF8" stroke-dasharray="3 3" opacity="0.85">
+    <animate attributeName="stroke-dashoffset" values="0;-12" dur="2s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="458" cy="186" r="13" fill="none" stroke="#FB923C" stroke-dasharray="3 3" opacity="0.85">
+    <animate attributeName="stroke-dashoffset" values="0;12" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
+
+  <g>
+    <path d="M524 70 l11 5 l-5 3 z" fill="#38BDF8"/>
+    <text x="540" y="76" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="10" fill="#38BDF8">A</text>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="2.6s" repeatCount="indefinite"/>
+  </g>
+  <g>
+    <path d="M436 192 l-11 3 l4 4 z" fill="#FB923C"/>
+    <text x="420" y="198" text-anchor="end" font-family="'Cascadia Code', 'JetBrains Mono', Consolas, monospace" font-size="10" fill="#FB923C">B</text>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 3;0 0" dur="3.1s" repeatCount="indefinite"/>
+  </g>
+</svg>
