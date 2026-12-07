@@ -92,14 +92,6 @@ I'm **Ifazul Haque** — an electronics engineer in training who spends most of 
 </p>
 
 <p align="center">
-  <img src="assets/snake.svg" width="100%" alt="Animated snake eating the contribution graph">
-</p>
-
-<p align="center">
-  <sub>One square per day, one gulp per contribution — the snake runs the whole year on loop.</sub>
-</p>
-
-<p align="center">
   <img src="assets/rule.svg" width="100%" height="6" alt="">
 </p>
 
