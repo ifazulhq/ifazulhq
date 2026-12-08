@@ -82,6 +82,14 @@ I'm **Ifazul Haque** — an electronics engineer in training who spends most of 
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C">
+  <img src="https://img.shields.io/badge/Oracle%20SQL-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle SQL">
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase">
+</p>
+
+<p align="center">
   <img src="assets/rule.svg" width="100%" height="6" alt="">
 </p>
 
@@ -89,6 +97,14 @@ I'm **Ifazul Haque** — an electronics engineer in training who spends most of 
 
 <p align="center">
   <img width="98%" src="https://streak-stats.demolab.com?user=ifazulhq&background=0A1424&border=1A2C46&stroke=1A2C46&ring=A78BFA&fire=FB923C&currStreakNum=7DD3FC&currStreakLabel=7DD3FC&sideNums=93A9C2&sideLabels=93A9C2&dates=5E7591&hide_border=true" alt="Contribution streak">
+</p>
+
+<p align="center">
+  <img src="assets/snake.svg" width="100%" alt="Animated snake eating the contribution graph">
+</p>
+
+<p align="center">
+  <sub>One square per day, one gulp per contribution — the snake runs the whole year on loop.</sub>
 </p>
 
 <p align="center">
