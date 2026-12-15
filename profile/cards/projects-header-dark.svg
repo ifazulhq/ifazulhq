@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="68" viewBox="0 0 1280 68" fill="none" role="img" aria-label="Projects section heading: 4 pinned repositories">
+  <style>
+    @font-face { font-family: 'JetBrains Mono'; font-style: normal; font-weight: 400; src: url(data:font/woff2;base64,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) format('woff2'); }
+@font-face { font-family: 'JetBrains Mono'; font-style: normal; font-weight: 700; src: url(data:font/woff2;base64,d09GMgABAAAAAAR8ABAAAAAACJwAAAQiAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiIbHhwoBmA/U1RBVEwAVBEICoYMhRALGAABNgIkAywEIAWEJgcgDAcb8gbIHoVN2XwU8yCmog64uIT9IT8e/t+u//a5jd+v6pscSFH3hFAIRRNLDyv/Zjh2/bT2680uZrqCyiCm88U1It5odBI0QpPIWSjX/0yFZScupz82BbiHUMbRnPgDn7q3cC0LKLJsTVrLlxVGBRhYl2AGuXsH8QLHlqmHEmgPSEpCSaioCO00CYFMfyXQcjy/DgnKUACBzEh1qIlXs+450SkgDZDZ5bSbalYhPZN2A1iXDY7rgInFAIkmvm0YuXYpgLfdTFf69/8v7KeKlsGA3rp6ljQyXcBgsUKoSeiOwnDU40KRDuHOR05kqJPQXYySkKIzQCBBVFMzaTdA+h4klNAdDVl1gsVAezVJ2c0ICRVdgYZISfNa8WbxVNwV18WV4FuFKOiEyvXvCbTHn8RcO94eBBMTUoDEFw3sm9Sxa8feHXtOyE65MXLmTKDG2bN59PSO7M0jWeQY9eN59Oig5FOnJvjTtB8kD/bj90XjBEbv2oHkm04GnUWHcv1UBgfqbnDnhI+n14/vqOTy0Q3LzZpnkTPRmO2APQDK0cXRbCiU9hUPTH7ls+RAW5du7dqsB2PafWu1Vz9Pyp75tONn/Mb3t/qpLPWZMxcK5AHgnrJUz3N3P9OKGm3Jz7ZAvbktcaWI6z0eiyzrPRJxWGSVUPvsTYoO5pqNsjdMh6LJTu2zSqClaaWQ7zkejSzpORbyeFJQO9PZWn2fpbtpQGpNXWlZz54o693v6rL35v4L2PLBIxdTNzqjP4/spW4xagXQXFsp4HqOx0JLY0fO4CnCyNEwQBIypjNHiCdMp54PcQaY/+DCU3eWvP1ZuuXamfr4anHL4QrbM6FvN/42gH761fPcji0uwm11tG+zEXYbDkcaxOVLO8HTLO4Q+UmDt5wXd3TO8NuQV1t0oJ7D5fbC/yNb2j4HlbqexxMPpOyamV0QrpO6ffkKvdxe+1Jd16woKynawIk3pu6fn1uWbUtAtGl7ayHjSn31muPh5IMnMzj2Wg3NjbrXysrXuuQ2kEaKQVW2DzIAW4vifCkLQppZvjk07P0off5vCXTpS7h44p1XteUvHPv5r4GiPO2jvxaqEgg+YiLtniD+z2wAiJ/M027YNVCMroIYXAAPwfFPagYuCOReVvOh6j5cSeL9n1ES5SY0u1YpQn8fiqSmWVEyU0BRNtKxoqIvLK8arsogaK+noqqmWdFJe9l/1FkStlKSO6EwQ+eEjNiZLYSYkIjOLEJnjMYJMQWtBUoKSq3GKMmc20RoaIkpKVRgtGF06lwZr9CwimI02K8Fx5JaT/Q51e9fOE5JxUzzFqECoyNiKqx3QFLDDZllGk2QIM7WMqP0mSCipIFCDXv+IDoqWn3atRMS0xHRO9XmjJJc+wn1tr+Rb0Tz7SuGAULqp1H83ZjnAQA=) format('woff2'); }
+    .t-reg { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-weight: 400; }
+    .t-bold { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; font-weight: 700; }
+    
+@keyframes ph0 {
+  0%, 2.00% { opacity: 0; transform: scale(0.35); }
+  3.38% { opacity: 1; transform: scale(1.08); }
+  4.50%, 86% { opacity: 1; transform: scale(1); }
+  93%, 100% { opacity: 0; transform: scale(0.35); }
+}
+.ph0 { transform-box: fill-box; transform-origin: center; animation: ph0 12s ease-out infinite; }
+@keyframes ph1 {
+  0%, 4.50% { opacity: 0; transform: scale(0.35); }
+  5.88% { opacity: 1; transform: scale(1.08); }
+  7.00%, 86% { opacity: 1; transform: scale(1); }
+  93%, 100% { opacity: 0; transform: scale(0.35); }
+}
+.ph1 { transform-box: fill-box; transform-origin: center; animation: ph1 12s ease-out infinite; }
+@keyframes ph2 {
+  0%, 7.00% { opacity: 0; transform: scale(0.35); }
+  8.38% { opacity: 1; transform: scale(1.08); }
+  9.50%, 86% { opacity: 1; transform: scale(1); }
+  93%, 100% { opacity: 0; transform: scale(0.35); }
+}
+.ph2 { transform-box: fill-box; transform-origin: center; animation: ph2 12s ease-out infinite; }
+@keyframes ph3 {
+  0%, 9.50% { opacity: 0; transform: scale(0.35); }
+  10.88% { opacity: 1; transform: scale(1.08); }
+  12.00%, 86% { opacity: 1; transform: scale(1); }
+  93%, 100% { opacity: 0; transform: scale(0.35); }
+}
+.ph3 { transform-box: fill-box; transform-origin: center; animation: ph3 12s ease-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; }
+    }
+  </style>
+  
+  <rect x="0.5" y="0.5" width="1279" height="67" rx="12" fill="#140A0B" stroke="#2E1A1C"/>
+  
+    <rect x="32" y="29" width="9" height="9" rx="2" fill="#FF5A5E"/>
+    <text x="50" y="38" class="t-bold" font-size="14" fill="#FBF3EC">projects</text>
+    <text x="136" y="38" class="t-reg" font-size="12.5" fill="#A98F8B">ls -la ~/repos</text>
+    <rect x="1098" y="27" width="11" height="11" rx="2.5" fill="#24100F"/><rect class="ph0" x="1098" y="27" width="11" height="11" rx="2.5" fill="#5A0D12"/><rect x="1114" y="27" width="11" height="11" rx="2.5" fill="#24100F"/><rect class="ph1" x="1114" y="27" width="11" height="11" rx="2.5" fill="#9A1218"/><rect x="1130" y="27" width="11" height="11" rx="2.5" fill="#24100F"/><rect class="ph2" x="1130" y="27" width="11" height="11" rx="2.5" fill="#E1141A"/><rect x="1146" y="27" width="11" height="11" rx="2.5" fill="#24100F"/><rect class="ph3" x="1146" y="27" width="11" height="11" rx="2.5" fill="#FF5A5E"/>
+    <text x="1248" y="38" text-anchor="end" class="t-reg" font-size="12.5" fill="#A98F8B">4 pinned</text>
+  
+</svg>

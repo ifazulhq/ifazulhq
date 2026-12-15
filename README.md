@@ -1,124 +1,39 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Ifazul Haque — B.Tech ECE student and full-stack developer. Silicon-trained. Software-obsessed. I build real-time systems where hardware, AI and interfaces feel alive.">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg"><img src="profile/cards/header-dark.svg" width="100%" alt="Ifazul Haque — B.Tech ECE student &amp; full-stack developer building real-time systems, Kolkata, India"></picture>
 </p>
 
 <p align="center">
-  <img src="assets/typing.svg" width="100%" alt="Terminal cycling through: building systems where silicon meets software; real-time video, logic gates, interfaces with a pulse; shipping code that survives contact with users.">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/about-light.svg"><img src="profile/cards/about-dark.svg" width="100%" alt="Git log timeline for Ifazul Haque"></picture>
 </p>
 
 <p align="center">
-  <a href="https://github.com/ifazulhq?tab=repositories"><img src="https://img.shields.io/badge/GITHUB-ifazulhq-0A1627?style=for-the-badge&logo=github&logoColor=7DD3FC&labelColor=060D18&color=16243B" alt="GitHub repositories"></a>
-  <img src="https://img.shields.io/badge/B.TECH-ECE%20%C2%B7%20INDIA-0A1627?style=for-the-badge&labelColor=060D18&color=16243B" alt="B.Tech Electronics and Communication Engineering, India">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stack-light.svg"><img src="profile/cards/stack-dark.svg" width="100%" alt="Tech stack: TypeScript, JavaScript, React, Next.js, Node.js, Express, Prisma, PostgreSQL, Redis, Vercel, HTML5, CSS3, Java, Python, C, Supabase"></picture>
 </p>
 
 <p align="center">
-  <img src="assets/rule.svg" width="100%" height="6" alt="">
-</p>
-
-## 01 · About
-
-I'm **Ifazul Haque** — an electronics engineer in training who spends most of his time shipping full-stack software. My work sits where circuits meet interfaces: adaptive video pipelines, logic simulators, collaborative hardware tools, and small experiments that make everyday things feel better.
-
-- **Real-time systems** — resumable uploads, background transcoding queues and adaptive HLS, as in [StreamFlow](https://github.com/ifazulhq/streamflow).
-- **Logic & simulation** — digital-logic simulators with AI-assisted synthesis, live timing diagrams and truth-table diagnostics.
-- **Interfaces with a pulse** — PWAs, editorial atlases and games designed to be used daily, not just demoed.
-
-<p align="center">
-  <img src="assets/rule.svg" width="100%" height="6" alt="">
-</p>
-
-## 02 · Selected work
-
-<p align="center">
-  <a href="https://github.com/ifazulhq/streamflow"><img src="assets/card-streamflow.svg" width="49%" alt="StreamFlow — scalable video ingestion and adaptive HLS streaming platform"></a>
-  <a href="https://github.com/ifazulhq/circuitverse-ai-pro"><img src="assets/card-circuitverse.svg" width="49%" alt="CircuitVerse AI Pro — digital logic simulator with Gemini AI circuit synthesis"></a>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img src="profile/cards/stats-dark.svg" width="49%" alt="GitHub stats for ifazulhq: 412 commits, 18 PRs, 11 issues, 24 stars, 8 repos"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img src="profile/cards/languages-dark.svg" width="49%" alt="Top code languages for ifazulhq"></picture>
 </p>
 
 <p align="center">
-  <a href="https://github.com/ifazulhq/syncarch"><img src="assets/card-syncarch.svg" width="49%" alt="SyncArch — real-time collaborative electronics workspace and simulator"></a>
-  <a href="https://github.com/ifazulhq/ember"><img src="assets/card-ember.svg" width="49%" alt="Ember — mobile-first Pomodoro and lo-fi study timer"></a>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img src="profile/cards/streak-dark.svg" width="100%" alt="GitHub contribution calendar and streak: 602 contributions, longest streak 19 days"></picture>
 </p>
 
 <p align="center">
-  <a href="https://github.com/ifazulhq/roll-call-kolkata"><img src="assets/card-rollcall.svg" width="49%" alt="Roll Call Kolkata — editorial street-food atlas of Kolkata"></a>
-  <a href="https://github.com/ifazulhq/grove-type"><img src="assets/card-grovetype.svg" width="49%" alt="Grove Type — earthy typing speed game with timed rounds and score cards"></a>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-header-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/projects-header-light.svg"><img src="profile/cards/projects-header-dark.svg" width="100%" alt="Pinned projects (4)"></picture>
 </p>
 
 <p align="center">
-  <sub><b>Live builds</b> — <a href="https://streamflow-nu-nine.vercel.app">StreamFlow</a> · <a href="https://circuitverse-ai-pro.vercel.app">CircuitVerse AI Pro</a> · <a href="https://syncarch.vercel.app">SyncArch</a> · <a href="https://ember-mu-eight.vercel.app">Ember</a> · <a href="https://roll-call-ifazulhq.vercel.app">Roll Call Kolkata</a> · <a href="https://grove-type.vercel.app">Grove Type</a></sub>
+  <a href="https://github.com/ifazulhq/streamflow"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-streamflow-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-streamflow-light.svg"><img src="profile/cards/project-streamflow-dark.svg" width="49%" alt="StreamFlow — Scalable video ingestion and adaptive HLS streaming with resumable uploads and transcoding queues."></picture></a> <a href="https://github.com/ifazulhq/syncarch"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-syncarch-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-syncarch-light.svg"><img src="profile/cards/project-syncarch-dark.svg" width="49%" alt="SyncArch — Real-time collaborative electronics workspace and microcontroller simulator with embedded C++ editing."></picture></a>
 </p>
 
 <p align="center">
-  <img src="assets/rule.svg" width="100%" height="6" alt="">
-</p>
-
-## 03 · Stack
-
-<p align="center">
-  <img src="assets/ticker.svg" width="100%" alt="Stack: TypeScript, Next.js, React, Node.js, Express, Prisma, PostgreSQL, Redis, BullMQ, AWS S3, Gemini AI, Vercel">
+  <a href="https://github.com/ifazulhq/grove-type"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-grove-type-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-grove-type-light.svg"><img src="profile/cards/project-grove-type-dark.svg" width="49%" alt="Grove Type — Earthy typing speed game with timed rounds, personal bests, and shareable score cards."></picture></a> <a href="https://github.com/ifazulhq/circuitverse-ai-pro"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-circuitverse-ai-pro-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-circuitverse-ai-pro-light.svg"><img src="profile/cards/project-circuitverse-ai-pro-dark.svg" width="49%" alt="CircuitVerse AI Pro — Interactive digital logic simulator with AI sub-circuit synthesis and live timing diagrams."></picture></a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111827" alt="JavaScript">
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js">
+  <a href="https://www.instagram.com/_ifazhaque_/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-instagram-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-instagram-light.svg"><img src="profile/cards/link-instagram-dark.svg" width="23%" alt="Instagram (@_ifazhaque_)"></picture></a> <a href="https://github.com/ifazulhq"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-github-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-github-light.svg"><img src="profile/cards/link-github-dark.svg" width="23%" alt="GitHub (@ifazulhq)"></picture></a> <a href="mailto:ifazulhaque6@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-email-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-email-light.svg"><img src="profile/cards/link-email-dark.svg" width="23%" alt="Email (ifazulhaque6@gmail.com)"></picture></a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
-  <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express">
-  <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma">
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis">
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Amazon%20S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white" alt="Amazon S3">
-  <img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini">
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C">
-  <img src="https://img.shields.io/badge/Oracle%20SQL-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle SQL">
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase">
-</p>
-
-<p align="center">
-  <img src="assets/rule.svg" width="100%" height="6" alt="">
-</p>
-
-## 04 · Signal
-
-<p align="center">
-  <img width="98%" src="https://streak-stats.demolab.com?user=ifazulhq&background=0A1424&border=1A2C46&stroke=1A2C46&ring=A78BFA&fire=FB923C&currStreakNum=7DD3FC&currStreakLabel=7DD3FC&sideNums=93A9C2&sideLabels=93A9C2&dates=5E7591&hide_border=true" alt="Contribution streak">
-</p>
-
-<p align="center">
-  <img src="assets/snake.svg" width="100%" alt="Animated snake eating the contribution graph">
-</p>
-
-<p align="center">
-  <sub>One square per day, one gulp per contribution — the snake runs the whole year on loop.</sub>
-</p>
-
-<p align="center">
-  <img src="assets/rule.svg" width="100%" height="6" alt="">
-</p>
-
-<p align="center">
-  <img src="assets/footer.svg" width="100%" alt="Let's turn ideas into systems. Building in public, real-time systems, AI and hardware.">
-</p>
-
-<p align="center">
-  <a href="https://github.com/ifazulhq?tab=repositories"><img src="https://img.shields.io/badge/ALL%20REPOSITORIES-0A1627?style=for-the-badge&logo=github&logoColor=7DD3FC&labelColor=060D18&color=16243B" alt="All repositories"></a>
-</p>
-
-<p align="center">
-  <sub><code>IFAZUL HAQUE</code> · INDIA · UTC+5:30</sub>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/footer-light.svg"><img src="profile/cards/footer-dark.svg" width="100%" alt="git push origin main — Everything up-to-date"></picture>
 </p>

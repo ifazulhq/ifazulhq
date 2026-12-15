@@ -1,0 +1,124 @@
+{
+  "username": "ifazulhq",
+  "shortName": "IFAZUL",
+  "fullName": "Ifazul Haque",
+  "role": "B.Tech ECE student & full-stack developer building real-time systems",
+  "location": "Kolkata, India",
+  "photo": "profile/photo.jpg",
+  "photoCrop": {
+    "left": 274,
+    "top": 180,
+    "width": 242,
+    "height": 242
+  },
+  "about": [
+    {
+      "message": "shipping multiplayer engines & real-time full-stack apps",
+      "date": "today"
+    },
+    {
+      "message": "learning distributed queues, HLS streaming & embedded C++",
+      "date": "this week"
+    },
+    {
+      "message": "shipped StreamFlow, CircuitVerse AI Pro & Grove Type",
+      "date": "Nov 2026"
+    },
+    {
+      "message": "built SyncArch collaborative microcontroller simulator",
+      "date": "Sep 2026"
+    },
+    {
+      "message": "init: B.Tech ECE & full-stack developer, Kolkata",
+      "date": "2026"
+    }
+  ],
+  "stack": [
+    "TypeScript",
+    "JavaScript",
+    "React",
+    "Next.js",
+    "Node.js",
+    "Express",
+    "Prisma",
+    "PostgreSQL",
+    "Redis",
+    "Vercel",
+    "HTML5",
+    "CSS3",
+    "Java",
+    "Python",
+    "C",
+    "Supabase"
+  ],
+  "projects": [
+    {
+      "name": "StreamFlow",
+      "repo": "streamflow",
+      "url": "https://github.com/ifazulhq/streamflow",
+      "description": "Scalable video ingestion and adaptive HLS streaming with resumable uploads and transcoding queues.",
+      "language": "TypeScript",
+      "tags": ["Next.js", "Express", "Redis"]
+    },
+    {
+      "name": "SyncArch",
+      "repo": "syncarch",
+      "url": "https://github.com/ifazulhq/syncarch",
+      "description": "Real-time collaborative electronics workspace and microcontroller simulator with embedded C++ editing.",
+      "language": "JavaScript",
+      "tags": ["Realtime", "C++", "Circuits"]
+    },
+    {
+      "name": "Grove Type",
+      "repo": "grove-type",
+      "url": "https://github.com/ifazulhq/grove-type",
+      "description": "Earthy typing speed game with timed rounds, personal bests, and shareable score cards.",
+      "language": "JavaScript",
+      "tags": ["Canvas", "Arcade", "WPM"]
+    },
+    {
+      "name": "CircuitVerse AI Pro",
+      "repo": "circuitverse-ai-pro",
+      "url": "https://github.com/ifazulhq/circuitverse-ai-pro",
+      "description": "Interactive digital logic simulator with AI sub-circuit synthesis and live timing diagrams.",
+      "language": "TypeScript",
+      "tags": ["Next.js", "React", "Prisma"]
+    }
+  ],
+  "links": [
+    {
+      "id": "instagram",
+      "label": "Instagram",
+      "handle": "@_ifazhaque_",
+      "url": "https://www.instagram.com/_ifazhaque_/"
+    },
+    {
+      "id": "github",
+      "label": "GitHub",
+      "handle": "@ifazulhq",
+      "url": "https://github.com/ifazulhq"
+    },
+    {
+      "id": "email",
+      "label": "Email",
+      "handle": "ifazulhaque6@gmail.com",
+      "url": "mailto:ifazulhaque6@gmail.com"
+    }
+  ],
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
