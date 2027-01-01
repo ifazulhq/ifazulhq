@@ -1242,12 +1242,16 @@ async function renderStreakCard(config, data, theme, fonts) {
 
   let monthsMarkup = '';
   let lastMonth = -1;
+  let lastLabelWeek = -3;
   for (let w = 0; w < weeks.length; w++) {
     const first = weeks[w][0];
     if (!first) continue;
     const m = parseInt(first.date.slice(5, 7), 10) - 1;
     if (m !== lastMonth && w < weeks.length - 1) {
-      monthsMarkup += `<text x="${gridX + w * pitch}" y="${gridY - 12}" class="t-reg" font-size="11" fill="${theme.secondary}">${monthNames[m]}</text>`;
+      if (w - lastLabelWeek >= 3) {
+        monthsMarkup += `<text x="${gridX + w * pitch}" y="${gridY - 12}" class="t-reg" font-size="11" fill="${theme.secondary}">${monthNames[m]}</text>`;
+        lastLabelWeek = w;
+      }
       lastMonth = m;
     }
   }

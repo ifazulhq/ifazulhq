@@ -53,28 +53,28 @@
   ],
   "projects": [
     {
-      "name": "StreamFlow",
-      "repo": "streamflow",
-      "url": "https://github.com/ifazulhq/streamflow",
-      "description": "Scalable video ingestion and adaptive HLS streaming with resumable uploads and transcoding queues.",
+      "name": "Chaos Club",
+      "repo": "chaos-club",
+      "url": "https://github.com/ifazulhq/chaos-club",
+      "description": "Server-authoritative multiplayer party games built with Next.js, Supabase, and Vercel.",
       "language": "TypeScript",
-      "tags": ["Next.js", "Express", "Redis"]
+      "tags": ["Next.js", "Supabase", "Realtime"]
     },
     {
-      "name": "SyncArch",
-      "repo": "syncarch",
-      "url": "https://github.com/ifazulhq/syncarch",
-      "description": "Real-time collaborative electronics workspace and microcontroller simulator with embedded C++ editing.",
-      "language": "JavaScript",
-      "tags": ["Realtime", "C++", "Circuits"]
+      "name": "Vybora",
+      "repo": "vybora",
+      "url": "https://github.com/ifazulhq/vybora",
+      "description": "Social platform in a 3D voxel world with synchronized watch rooms, LiveKit lounges, and messaging.",
+      "language": "TypeScript",
+      "tags": ["Three.js", "LiveKit", "Next.js"]
     },
     {
-      "name": "Grove Type",
-      "repo": "grove-type",
-      "url": "https://github.com/ifazulhq/grove-type",
-      "description": "Earthy typing speed game with timed rounds, personal bests, and shareable score cards.",
-      "language": "JavaScript",
-      "tags": ["Canvas", "Arcade", "WPM"]
+      "name": "Iron Drift",
+      "repo": "iron-drift",
+      "url": "https://github.com/ifazulhq/iron-drift",
+      "description": "Realistic 3D multiplayer vehicular arena combat game powered by PlayCanvas, Colyseus, and Prisma.",
+      "language": "TypeScript",
+      "tags": ["PlayCanvas", "Colyseus", "Prisma"]
     },
     {
       "name": "CircuitVerse AI Pro",
