@@ -13,20 +13,20 @@
   },
   "about": [
     {
-      "message": "shipping multiplayer engines & real-time full-stack apps",
+      "message": "shipping 3D multiplayer games & interactive social platforms",
       "date": "today"
     },
     {
-      "message": "learning distributed queues, HLS streaming & embedded C++",
+      "message": "learning PlayCanvas physics, Colyseus sync & Three.js voxel worlds",
       "date": "this week"
     },
     {
-      "message": "shipped StreamFlow, CircuitVerse AI Pro & Grove Type",
-      "date": "Nov 2026"
+      "message": "shipped Iron Drift, Vybora & Chaos Club in TypeScript",
+      "date": "Dec 2026"
     },
     {
-      "message": "built SyncArch collaborative microcontroller simulator",
-      "date": "Sep 2026"
+      "message": "built CircuitVerse AI Pro digital logic simulator",
+      "date": "Nov 2026"
     },
     {
       "message": "init: B.Tech ECE & full-stack developer, Kolkata",
